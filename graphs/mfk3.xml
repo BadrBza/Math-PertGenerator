@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Created with Graph Editor-->
+<graph title="mfk3" type="PERT">
+<nodes>
+    <node id="1">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>1</label>
+        <color>#FFFFFF</color>
+        <start>0</start>
+        <end>0</end>
+    </node>
+    <node id="2">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>2</label>
+        <color>#FFFFFF</color>
+        <start>5</start>
+        <end>5</end>
+    </node>
+    <node id="3">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>3</label>
+        <color>#FFFFFF</color>
+        <start>15</start>
+        <end>15</end>
+    </node>
+    <node id="4">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>4</label>
+        <color>#FFFFFF</color>
+        <start>18</start>
+        <end>18</end>
+    </node>
+    <node id="5">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>5</label>
+        <color>#FFFFFF</color>
+        <start>19</start>
+        <end>19</end>
+    </node>
+</nodes>
+<edges>
+    <edge>
+        <source>1</source>
+        <target>2</target>
+        <stroke>2</stroke>
+        <label>A/5</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>2</source>
+        <target>3</target>
+        <stroke>2</stroke>
+        <label>B/10</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>3</source>
+        <target>4</target>
+        <stroke>2</stroke>
+        <label>C/3</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>4</source>
+        <target>5</target>
+        <stroke>2</stroke>
+        <label>D/1</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>1</source>
+        <target>5</target>
+        <stroke>1</stroke>
+        <label>E/3</label>
+        <color>#000000</color>
+    </edge>
+</edges>
+</graph>

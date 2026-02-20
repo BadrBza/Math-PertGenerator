@@ -1,0 +1,17 @@
+﻿{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run pert.main (avec JGraphT)",
+      "request": "launch",
+      "mainClass": "pert.main",
+      "projectName": "B2MATH-2425S1-BouziaBadr",
+      "classPaths": [
+        "${workspaceFolder}/bin",
+        "${workspaceFolder}/lib/jgrapht-core-1.5.2.jar",
+        "${workspaceFolder}/lib/jheaps-0.14.jar"
+      ]
+    }
+  ]
+}

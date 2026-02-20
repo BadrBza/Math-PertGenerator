@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!--Created with Graph Editor-->
+<graph title="mfk2" type="PERT">
+<nodes>
+    <node id="1">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>1</label>
+        <color>#FFFFFF</color>
+        <start>0</start>
+        <end>0</end>
+    </node>
+    <node id="2">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>2</label>
+        <color>#FFFFFF</color>
+        <start>5</start>
+        <end>5</end>
+    </node>
+    <node id="3">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>3</label>
+        <color>#FFFFFF</color>
+        <start>3</start>
+        <end>21</end>
+    </node>
+    <node id="4">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>4</label>
+        <color>#FFFFFF</color>
+        <start>15</start>
+        <end>15</end>
+    </node>
+    <node id="5">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>5</label>
+        <color>#FFFFFF</color>
+        <start>22</start>
+        <end>22</end>
+    </node>
+    <node id="6">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>6</label>
+        <color>#FFFFFF</color>
+        <start>22</start>
+        <end>22</end>
+    </node>
+    <node id="7">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>7</label>
+        <color>#FFFFFF</color>
+        <start>29</start>
+        <end>29</end>
+    </node>
+    <node id="8">
+        <x>0</x>
+        <y>0</y>
+        <radius>20</radius>
+        <label>8</label>
+        <color>#FFFFFF</color>
+        <start>29</start>
+        <end>29</end>
+    </node>
+</nodes>
+<edges>
+    <edge>
+        <source>1</source>
+        <target>5</target>
+        <stroke>1</stroke>
+        <label>A/1</label>
+        <color>#000000</color>
+    </edge>
+    <edge>
+        <source>3</source>
+        <target>7</target>
+        <stroke>1</stroke>
+        <label>B/5</label>
+        <color>#000000</color>
+    </edge>
+    <edge>
+        <source>2</source>
+        <target>4</target>
+        <stroke>2</stroke>
+        <label>C/10</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>1</source>
+        <target>2</target>
+        <stroke>2</stroke>
+        <label>D/5</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>6</source>
+        <target>7</target>
+        <stroke>2</stroke>
+        <label>E/7</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>1</source>
+        <target>6</target>
+        <stroke>1</stroke>
+        <label>F/10</label>
+        <color>#000000</color>
+    </edge>
+    <edge>
+        <source>4</source>
+        <target>5</target>
+        <stroke>2</stroke>
+        <label>G/7</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>3</source>
+        <target>8</target>
+        <stroke>1</stroke>
+        <label>H/8</label>
+        <color>#000000</color>
+    </edge>
+    <edge>
+        <source>1</source>
+        <target>3</target>
+        <stroke>1</stroke>
+        <label>I/3</label>
+        <color>#000000</color>
+    </edge>
+    <edge>
+        <source>7</source>
+        <target>8</target>
+        <stroke>2</stroke>
+        <label>J/0</label>
+        <color>#FF0000</color>
+    </edge>
+    <edge>
+        <source>5</source>
+        <target>6</target>
+        <stroke>2</stroke>
+        <label>K/0</label>
+        <color>#FF0000</color>
+    </edge>
+</edges>
+</graph>
