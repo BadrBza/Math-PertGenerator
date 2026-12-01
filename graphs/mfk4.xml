@@ -17,8 +17,8 @@
         <radius>20</radius>
         <label>2</label>
         <color>#FFFFFF</color>
-        <start>9</start>
-        <end>9</end>
+        <start>10</start>
+        <end>10</end>
     </node>
     <node id="3">
         <x>0</x>
@@ -26,8 +26,8 @@
         <radius>20</radius>
         <label>3</label>
         <color>#FFFFFF</color>
-        <start>13</start>
-        <end>13</end>
+        <start>17</start>
+        <end>17</end>
     </node>
     <node id="4">
         <x>0</x>
@@ -35,8 +35,8 @@
         <radius>20</radius>
         <label>4</label>
         <color>#FFFFFF</color>
-        <start>20</start>
-        <end>20</end>
+        <start>27</start>
+        <end>27</end>
     </node>
     <node id="5">
         <x>0</x>
@@ -44,8 +44,8 @@
         <radius>20</radius>
         <label>5</label>
         <color>#FFFFFF</color>
-        <start>21</start>
-        <end>21</end>
+        <start>30</start>
+        <end>30</end>
     </node>
 </nodes>
 <edges>
@@ -53,35 +53,35 @@
         <source>1</source>
         <target>2</target>
         <stroke>2</stroke>
-        <label>A/9</label>
+        <label>A/10</label>
         <color>#FF0000</color>
     </edge>
     <edge>
         <source>2</source>
         <target>3</target>
         <stroke>2</stroke>
-        <label>B/4</label>
+        <label>B/7</label>
         <color>#FF0000</color>
     </edge>
     <edge>
         <source>3</source>
         <target>4</target>
         <stroke>2</stroke>
-        <label>C/7</label>
+        <label>C/10</label>
         <color>#FF0000</color>
     </edge>
     <edge>
         <source>4</source>
         <target>5</target>
         <stroke>2</stroke>
-        <label>D/1</label>
+        <label>D/3</label>
         <color>#FF0000</color>
     </edge>
     <edge>
-        <source>1</source>
-        <target>5</target>
+        <source>2</source>
+        <target>4</target>
         <stroke>1</stroke>
-        <label>E/5</label>
+        <label>E/6</label>
         <color>#000000</color>
     </edge>
 </edges>
